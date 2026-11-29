@@ -42,7 +42,7 @@
     "dev": "bun src/cli/index.ts"
   },
   "dependencies": {
-    "@getpaseo/client": "^0.16.2",
+    "@getpaseo/client": "^0.17.5",
     "@sailresearch/sdk": "0.19.0",
     "commander": "^15.1.0",
     "esbuild": "^0.28.2",
